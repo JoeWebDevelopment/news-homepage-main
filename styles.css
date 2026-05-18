@@ -1,0 +1,387 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+
+@layer customProperties{
+    :root{
+
+        /* Colors */
+        --clr-dark: #000;
+        --clr-white: #fff;
+        --clr-grey-300: #C5C6CE;
+        --clr-grey-200: #D8D8D8;
+        --clr-navy-950: #00001A;
+        --clr-navy-600: #5E607A;
+        --clr-gold: #E9AA52;
+        --clr-red: #F15D51;
+
+        /* Font sizes */
+    --fs-heading-xl: 3.5rem;    
+    --fs-heading-lg: 2.5rem;    
+    --fs-heading-md: 2rem;      
+    --fs-heading-sm: 1.25rem;   
+    --fs-heading-xs: 1.125rem;   
+    --fs-body: 0.9375rem;
+    
+    /* Font Family */
+
+    --ff-body: "Inter", sans-serif;
+
+
+    }
+}
+
+
+@layer reset{
+    *{
+        margin:0;
+    }
+
+}
+
+main{
+    width: 100%;
+}
+
+body{
+    font-family: var(--ff-body);
+    padding: 1rem;
+}
+
+.container{
+    width: min(100% - 2rem, 1112px);
+    margin: 0 auto;
+
+}
+
+nav{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    max-width: 1112px;
+    margin: 0 auto;
+
+
+}
+
+.hamburger-menu-container{
+    display: none;
+}
+
+
+.nav-links{
+    display: flex;
+    flex-direction: row;
+    gap: 2.5rem;
+    text-decoration: none;
+    list-style-type: none;
+
+}
+
+.nav-link{
+    text-decoration: none;
+    color: var(--clr-navy-600);
+    font-size: var(--fs-body);
+    font-style: normal;
+    font-weight: 400;
+    line-height: 26px
+}
+
+.nav-link:hover{
+    color: var(--clr-gold);
+}
+
+.topstory-img{
+    width: 100%;
+    grid-area: img;
+}
+
+.btn-link{
+    padding: 1rem 2rem;
+    background-color: var(--clr-red);
+    color: black;
+    font-family: 'Inter', sans-serif;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 24px; 
+    letter-spacing: 4.38px;
+    text-decoration: none;
+    text-decoration: none;
+}
+
+.top-story-heading{
+    font-size: var(--fs-heading-xl);
+    font-style: normal;
+    font-weight: 800;
+    line-height: 56px;
+}
+
+.top-story{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-area: top;
+    gap: 1rem;
+    align-items: center;
+}
+
+header{
+    margin-block: 4rem;
+}
+
+.articles-grid{
+    display: grid;
+    grid-template-areas:
+    
+    "img img aside"
+    "top top aside"
+    "article article article"
+    ;
+     gap: clamp(1rem, 3vw, 2rem);
+}
+
+.top-story-content{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 2rem;
+}
+
+.top-story-text{
+
+font-size: 15px;
+font-style: normal;
+font-weight: 400;
+line-height: 26px;
+color: var(--clr-navy-600);
+}
+
+aside{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 2rem;
+    background-color: var(--clr-navy-950);
+    padding: 1rem 1.5rem;
+    flex-direction: column;
+    grid-area: aside;
+}
+
+.article-list-side{
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.aside-heading{
+color: var(--clr-gold);
+font-size: 32px;
+font-style: normal;
+font-weight: 700;
+line-height: 32px; 
+}
+
+.aside-article h3{
+color: var(--clr-white);
+font-size: 20px;
+font-style: normal;
+font-weight: 800;
+line-height: 24px;
+}
+
+.article-excerpt{
+color: var(--clr-grey-300);
+font-size: 15px;
+font-style: normal;
+font-weight: 400;
+line-height: 26px;
+}
+
+.top-three{
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    justify-content: space-evenly;
+    align-items: center;
+    grid-area: article;
+    margin-block: 3rem;
+
+}
+
+.article-card{
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    align-items: center;
+    max-width: 341px;
+}
+
+.article-container{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: .5rem;
+}
+
+.article-card img{
+    max-width: 195px;
+    max-height: 134px;
+}
+
+.article-container h4{
+font-size: 32px;
+font-style: normal;
+font-weight: 700;
+line-height: 32px;
+color: red;
+margin: 0;
+
+}
+
+.article-container h5{
+    color: var(--clr-navy-950);
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 800;
+    line-height: 24px;
+    margin: 0;
+}
+
+.article-container p{
+
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 26px; 
+    margin: 0;
+
+}
+
+
+/* Media Queries */
+/* Tablet */
+
+/* Smaller Desktop */
+
+/* 1100 */
+@media (max-width: 1100px){
+
+    .top-story-heading{
+
+    }
+}
+
+
+@media (max-width: 900px){
+
+.articles-grid{
+    grid-template-areas: 
+
+    "img"
+    "top"
+    "aside"
+    "article"
+    
+    
+    
+    ;
+
+}
+
+.top-story{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.top-three{
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 3rem;
+}
+.container{
+    width: min(100% - 6rem, 1112px);
+}
+
+aside{
+    padding: 4rem 1.5rem;
+    align-items: flex-start;
+}
+
+.desktop-nav-links{
+    display: none;
+}
+
+.hamburger-menu-container{
+    display: block;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    padding-inline-end: 3rem;
+
+}
+
+.nav-links-mobile{
+    flex-direction: column;
+    padding: 1rem 2rem;
+    position: absolute;
+    z-index: 99;
+    background-color: var(--clr-white);
+    height: 500px;
+    width: 30vw;
+    margin: 0;
+    list-style-type: none;
+    gap: 2rem;
+    display: flex;
+    
+    
+}
+
+.hidden{
+    display: none;
+}
+
+
+
+.nav-link{
+    color: black;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 24px;
+}
+header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.close-menu-btn{
+    background-color: transparent;
+    border: none;
+    align-self: flex-end;
+    justify-self: flex-end;
+    margin-bottom: 2rem;
+}
+
+.hamburger-menu-btn{
+    background-color: transparent;
+    border: none;
+}
+
+.close-menu{
+    align-self: flex-end;
+    justify-self: flex-end;
+
+}
+
+.close-menu-btn{
+    
+}
+}
+
+
+
+/* Mobile */
